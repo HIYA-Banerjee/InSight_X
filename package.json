@@ -2,6 +2,7 @@
   "name": "insightx-ai",
   "private": true,
   "version": "0.1.0",
+  "packageManager": "pnpm@11.9.0",
   "workspaces": [
     "apps/*",
     "packages/*"
@@ -16,6 +17,7 @@
     "@types/node": "^20",
     "eslint": "^8",
     "eslint-config-next": "^15",
+    "eslint-config-prettier": "^9.1.0",
     "husky": "^9",
     "lint-staged": "^15",
     "postcss": "^8",
@@ -23,5 +25,15 @@
     "tailwindcss": "^3",
     "turbo": "^2",
     "typescript": "^5"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@nestjs/core",
+      "@prisma/client",
+      "@prisma/engines",
+      "prisma",
+      "sharp",
+      "unrs-resolver"
+    ]
   }
 }
