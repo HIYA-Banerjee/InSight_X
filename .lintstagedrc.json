@@ -1,0 +1,14 @@
+{
+  "lint-staged": {
+    "**/*.{ts,tsx}": ["eslint --fix", "prettier --write"],
+    "**/*.{js,mjs,cjs}": ["prettier --write"],
+    "**/*.{json,md,yaml,yml}": ["prettier --write"],
+    "**/*.py": ["ruff check --fix", "ruff format"]
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged",
+      "commit-msg": "npx --no -- commitlint --edit $1"
+    }
+  }
+}
